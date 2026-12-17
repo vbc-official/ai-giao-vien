@@ -13,6 +13,8 @@ metadata:
 
 # AI Giáo Viên
 
+> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+
 Kỹ năng này hỗ trợ giáo viên Việt Nam thiết kế Kế hoạch bài dạy (giáo án), bài giảng trình chiếu và bộ đề kiểm tra định kỳ đúng chuẩn Chương trình Giáo dục phổ thông 2018, bám sát **Công văn 5512/BGDĐT-GDTrH** (cấp THCS/THPT) và **Công văn 2345/BGDĐT-GDTH** (cấp Tiểu học).
 
 ## Khi nào kích hoạt (When to Use)
