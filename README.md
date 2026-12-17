@@ -1,6 +1,6 @@
-# AI Giáo Viên (`AI-31`)
+# AI Giáo Viên
 
-> **Soạn giáo án, đề thi và bài giảng.** — Dành cho **Giáo viên** | Phân nhóm: **Việt Nam** | Danh mục: `Education, Made for Vietnam`
+> **Soạn giáo án, đề thi và bài giảng.** - Dành cho **Giáo viên** | Phân nhóm: **Việt Nam** | Danh mục: `Education, Made for Vietnam`
 
 Soạn giáo án, đề thi và bài giảng.
 
@@ -15,17 +15,17 @@ Soạn giáo án, đề thi và bài giảng.
 
 ## Quy trình thực hiện (Workflow)
 
-1. **Hoạt động 1 — Mở đầu (Khởi động / Xác định vấn đề)**: Tạo tình huống có vấn đề, trò chơi ngắn hoặc câu hỏi gợi mở gắn thực tiễn (5–7 phút) để dẫn dắt tự nhiên vào bài mới.
-2. **Hoạt động 2 — Hình thành kiến thức mới**: Chia thành các nhiệm vụ nhỏ (2.1, 2.2...). Mỗi hoạt động trình bày đủ 4 bước sư phạm theo CV 5512:
-3. **Hoạt động 3 — Luyện tập**: Câu hỏi, bài tập củng cố trực tiếp kiến thức vừa học, có phiếu học tập hoặc rubric chấm nhanh theo mức độ.
-4. **Hoạt động 4 — Vận dụng**: Giao nhiệm vụ mở gắn đời sống thực tế, khuyến khích tự học ở nhà, làm việc nhóm nhỏ hoặc tạo sản phẩm học tập.
-5. Lập **Ma trận đề** phân bổ tỷ lệ điểm theo 4 mức độ chuẩn (gợi ý phổ thông: Nhận biết 40% – Thông hiểu 30% – Vận dụng 20% – Vận dụng cao 10%, hoặc điều chỉnh theo công văn hướng dẫn của Sở/Trường).
-6. Lập **Bảng đặc tả** đối chiếu từng đơn vị kiến thức với yêu cầu cần đạt và số lượng câu hỏi Trắc nghiệm khách quan (TNKQ) / Tự luận (TL).
+1. Xác định Khung pháp lý & Mục tiêu bài học (GDPT 2018)
+2. Thiết kế Chuỗi 4 Hoạt động học tập (hoặc Ma trận Đề thi)
+3. Tích hợp Học liệu, Phiếu học tập & Phân hóa đối tượng
+4. Rà soát Thuật ngữ & Tính khả thi trên lớp
+5. Bảng phân biệt nhanh Công văn 5512 vs. Công văn 2345
+6. Quy tắc Phân bổ Đề kiểm tra 4 mức độ
 
 ## Tài liệu bên trong
 
-- [skills/ai-giao-vien/SKILL.md](./skills/ai-giao-vien/SKILL.md) — Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
-- [skills/ai-giao-vien/references/templates.md](./skills/ai-giao-vien/references/templates.md) — Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
+- [skills/ai-giao-vien/SKILL.md](./skills/ai-giao-vien/SKILL.md) - Hướng dẫn vận hành, Smart Defaults, cấu trúc đầu ra và Checklist kiểm chứng.
+- [skills/ai-giao-vien/references/templates.md](./skills/ai-giao-vien/references/templates.md) - Biểu mẫu copy-ready & ví dụ thực tế tiếng Việt.
 
 ---
 
@@ -47,5 +47,5 @@ Chép thư mục `skills/ai-giao-vien/` vào thư mục skills tương ứng (`~
 
 ## Giấy phép
 
-Phát hành theo giấy phép **[MIT License](./LICENSE)** — Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
+Phát hành theo giấy phép **[MIT License](./LICENSE)** - Copyright (c) 2026 Vietnam Enterprise Community Development Co., Ltd. (Cộng đồng Doanh nghiệp Việt Nam).
 Thuộc bộ sưu tập [vbc-official/ai-skills](https://github.com/vbc-official/ai-skills).

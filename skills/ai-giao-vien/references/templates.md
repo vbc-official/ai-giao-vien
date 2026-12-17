@@ -1,4 +1,4 @@
-# Tài liệu mẫu: AI Giáo Viên (AI-31)
+# Tài liệu mẫu: AI Giáo Viên
 
 ## Mẫu 1: Khung Kế hoạch bài dạy chuẩn Công văn 5512/BGDĐT-GDTrH (THCS/THPT)
 
@@ -15,7 +15,7 @@ I. MỤC TIÊU
 3. Về phẩm chất: (Chăm chỉ / Trung thực / Trách nhiệm / Nhân ái / Yêu nước)
 
 II. THIẾT BỊ DẠY HỌC VÀ HỌC LIỆU
-- Giáo viên: Máy chiếu, phiếu học tập số 1–2, rubric đánh giá.
+- Giáo viên: Máy chiếu, phiếu học tập số 1-2, rubric đánh giá.
 - Học sinh: SGK, vở ghi, đồ dùng học tập.
 
 III. TIẾN TRÌNH DẠY HỌC
@@ -30,7 +30,7 @@ III. TIẾN TRÌNH DẠY HỌC
 4. Hoạt động 4: Vận dụng (... phút)
 ```
 
-## Mẫu 2: Khung Ma trận Đề kiểm tra 4 mức độ (40% – 30% – 20% – 10%)
+## Mẫu 2: Khung Ma trận Đề kiểm tra 4 mức độ (40% - 30% - 20% - 10%)
 
 | TT | Chủ đề / Nội dung | Nhận biết (TN/TL) | Thông hiểu (TN/TL) | Vận dụng (TN/TL) | Vận dụng cao (TL) | Tổng điểm |
 |---:|---|---:|---:|---:|---:|---:|
@@ -57,9 +57,9 @@ IV. ĐIỀU CHỈNH SAU BÀI DẠY (nếu có)
 
 ---
 
-## Ví dụ thực tế: Hoạt động 2 — Hình thành kiến thức (Ngữ văn 7, Kết nối tri thức, CV 5512)
+## Ví dụ thực tế: Hoạt động 2 - Hình thành kiến thức (Ngữ văn 7, Kết nối tri thức, CV 5512)
 
-**Bài:** *Bầy chim chìa vôi* (Nguyễn Quang Thiều) — **Hoạt động 2.1: Tìm hiểu diễn biến tâm trạng của hai anh em Mon và Mên (15 phút)**
+**Bài:** *Bầy chim chìa vôi* (Nguyễn Quang Thiều) - **Hoạt động 2.1: Tìm hiểu diễn biến tâm trạng của hai anh em Mon và Mên (15 phút)**
 
 - **Mục tiêu:** Học sinh nhận biết được chi tiết miêu tả hành động, lời nói và phân tích được tình yêu thương loài vật, sự hồn nhiên của hai anh em trong đêm mưa.
 - **Nội dung:** Học sinh làm việc nhóm đôi hoàn thành **Phiếu học tập số 1** trong 5 phút (tìm 3 chi tiết lời nói/hành động của Mon và Mên; giải thích vì sao hai em lo lắng cho tổ chim chìa vôi).
