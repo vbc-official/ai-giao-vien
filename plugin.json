@@ -1,0 +1,18 @@
+{
+  "name": "ai-giao-vien",
+  "displayName": "AI Giáo Viên (AI-31) — Soạn giáo án, đề thi và bài giảng",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ai-giao-vien",
+  "homepage": "https://github.com/vbc-official/ai-giao-vien",
+  "description": "Soạn giáo án, đề thi và bài giảng. Dành cho Giáo viên.",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Khi giáo viên cần soạn Kế hoạch bài dạy (KHBD) mới hoặc chuyển đổi giáo án cũ sang chuẩn Công văn 5512 / 2345 theo định hướng phát triển phẩm chất, năng lực",
+    "Khi cần xây dựng đề kiểm tra giữa kỳ, cuối kỳ, kiểm tra 15 phút / 45 phút kèm ma trận đề 4 mức độ (Nhận biết, Thông hiểu, Vận dụng, Vận dụng cao), bảng đặc tả và hướng dẫn chấm / đáp án chi tiết",
+    "Khi cần phác thảo kịch bản slide bài giảng, câu hỏi tương tác nhanh (warm-up/exit ticket) hoặc phiếu học tập, rubric đánh giá hoạt động nhóm cho học sinh"
+  ]
+}
