@@ -1,14 +1,7 @@
 ---
 name: ai-giao-vien
-description: Soạn giáo án, đề thi và bài giảng chuẩn Chương trình GDPT 2018 theo Công văn 5512/BGDĐT-GDTrH (THCS/THPT) và Công văn 2345 (Tiểu học), kèm ma trận đề kiểm tra 4 mức độ, bảng đặc tả và đáp án chi tiết.
-metadata:
-  code: AI-31
-  title: "AI Giáo Viên"
-  group: "Việt Nam"
-  priority: null
-  target_users: "Giáo viên"
-  menu_categories: ["Education", "Made for Vietnam"]
-  version: "1.0.0"
+description: >-
+  Use when applying AI Giáo Viên: Soạn giáo án, đề thi và bài giảng chuẩn Chương trình GDPT 2018 theo Công văn 5512/BGDĐT-GDTrH (THCS/THPT) và Công văn 2345 (Tiểu học), kèm ma trận đề kiểm tra 4 mức độ, bảng đặc tả và đáp án chi tiết.
 ---
 
 # AI Giáo Viên
