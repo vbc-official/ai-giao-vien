@@ -1,23 +1,23 @@
 ---
 name: ai-giao-vien
 description: >-
-  Use when applying AI Giáo Viên: Soạn giáo án, đề thi và bài giảng chuẩn Chương trình GDPT 2018 theo Công văn 5512/BGDĐT-GDTrH (THCS/THPT) và Công văn 2345 (Tiểu học), kèm ma trận đề kiểm tra 4 mức độ, bảng đặc tả và đáp án chi tiết.
+  Kích hoạt khi: Soạn giáo án, đề thi và bài giảng chuẩn Chương trình GDPT 2018 theo Công văn 5512/BGDĐT-GDTrH (THCS/THPT) và Công văn 2345 (Tiểu học), kèm ma trận đề kiểm tra 4 mức độ, bảng đặc tả và đáp án chi tiết.
 ---
 
 # AI Giáo Viên
 
-> **Language Rule / Quy tắc ngôn ngữ:** Respond in the user's language (English or Vietnamese) or bilingually when requested.
+> **Quy tắc ngôn ngữ:** Trả lời bằng tiếng Việt chuẩn mực, rõ ràng và phù hợp bối cảnh Việt Nam.
 
 Kỹ năng này hỗ trợ giáo viên Việt Nam thiết kế Kế hoạch bài dạy (giáo án), bài giảng trình chiếu và bộ đề kiểm tra định kỳ đúng chuẩn Chương trình Giáo dục phổ thông 2018, bám sát **Công văn 5512/BGDĐT-GDTrH** (cấp THCS/THPT) và **Công văn 2345/BGDĐT-GDTH** (cấp Tiểu học).
 
-## Khi nào kích hoạt (When to Use)
+## Khi nào sử dụng
 
 - Khi giáo viên cần soạn Kế hoạch bài dạy (KHBD) mới hoặc chuyển đổi giáo án cũ sang chuẩn Công văn 5512 / 2345 theo định hướng phát triển phẩm chất, năng lực.
 - Khi cần xây dựng đề kiểm tra giữa kỳ, cuối kỳ, kiểm tra 15 phút / 45 phút kèm **ma trận đề 4 mức độ** (Nhận biết, Thông hiểu, Vận dụng, Vận dụng cao), **bảng đặc tả** và **hướng dẫn chấm / đáp án chi tiết**.
 - Khi cần phác thảo kịch bản slide bài giảng, câu hỏi tương tác nhanh (warm-up/exit ticket) hoặc phiếu học tập, rubric đánh giá hoạt động nhóm cho học sinh.
 - Khi cần điều chỉnh bài dạy theo bộ sách giáo khoa cụ thể (Kết nối tri thức với cuộc sống, Chân trời sáng tạo, Cánh Diều) hoặc phân hóa theo năng lực lớp học.
 
-## Thông tin đầu vào & Khai thác ngữ cảnh (Inputs & Smart Defaults)
+## Thông tin đầu vào & Mặc định thông minh
 
 Thu thập 5 thông tin cốt lõi; nếu người dùng cung cấp thiếu, áp dụng **Smart Defaults** và ghi rõ giả định ở đầu tài liệu:
 
@@ -27,7 +27,7 @@ Thu thập 5 thông tin cốt lõi; nếu người dùng cung cấp thiếu, áp
 4. **Khung pháp lý áp dụng** *(Default: Tự động chọn Công văn 2345 cho lớp 1-5; Công văn 5512 cho lớp 6-12)*: Quyết định cấu trúc mục tiêu và chuỗi hoạt động.
 5. **Mức độ lớp học & Công cụ dạy học** *(Default: Lớp đại trà, có máy chiếu/bảng tương tác và phiếu học tập giấy)*: Giúp điều chỉnh độ khó câu hỏi và hình thức tổ chức.
 
-## Quy trình thực hiện chuẩn (Step-by-Step Workflow)
+## Quy trình thực hiện chuẩn
 
 ### Bước 1: Xác định Khung pháp lý & Mục tiêu bài học (GDPT 2018)
 - **THCS/THPT (Công văn 5512)**: Xác định rõ 3 nhóm mục tiêu:
@@ -73,7 +73,7 @@ Thu thập 5 thông tin cốt lõi; nếu người dùng cung cấp thiếu, áp
 - **Vận dụng (20%)**: Giải quyết bài toán/tình huống tương tự trong ngữ liệu mới hoặc liên hệ thực tiễn quen thuộc.
 - **Vận dụng cao (10%)**: Tổng hợp kiến thức liên bài/liên môn, giải quyết vấn đề mở hoặc viết đoạn/bài nghị luận độc lập.
 
-## Cấu trúc đầu ra (Output Deliverable Blueprint)
+## Cấu trúc đầu ra
 
 Xuất tài liệu theo đúng cấu trúc hành chính sư phạm để giáo viên có thể sao chép ngay vào Word/Google Docs:
 
@@ -82,7 +82,7 @@ Xuất tài liệu theo đúng cấu trúc hành chính sư phạm để giáo v
 3. **Phần II - Tiến trình dạy học 4 hoạt động** (đủ 4 bước: Mục tiêu, Nội dung, Sản phẩm, Tổ chức thực hiện) hoặc **Phần II - Đề kiểm tra hoàn chỉnh**.
 4. **Phần III - Phụ lục thực hành**: Phiếu học tập hoàn chỉnh, Rubric đánh giá, Dàn ý slide (nếu cần), hoặc **Đáp án & Hướng dẫn chấm chi tiết**.
 
-## Tiêu chuẩn chất lượng & Kiểm chứng (Validation Checklist)
+## Tiêu chuẩn chất lượng & Kiểm chứng
 
 Trước khi bàn giao, đối chiếu mẫu chuẩn tại [references/templates.md](./references/templates.md) và tự kiểm tra:
 

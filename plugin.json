@@ -1,6 +1,6 @@
 {
   "name": "ai-giao-vien",
-  "displayName": "AI Giáo Viên - Create lesson plans, exam matrices, and lectures | Soạn giáo án, đề thi và bài giảng",
+  "displayName": "AI Giáo Viên - Soạn giáo án, đề thi và bài giảng",
   "version": "1.0.0",
   "author": {
     "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
@@ -8,7 +8,7 @@
   },
   "repository": "https://github.com/vbc-official/ai-giao-vien",
   "homepage": "https://github.com/vbc-official",
-  "description": "Create lesson plans, exam matrices, and lectures. Soạn giáo án, đề thi và bài giảng. Target: Teachers / Giáo viên.",
+  "description": "Soạn giáo án, đề thi và bài giảng. Đối tượng: Giáo viên.",
   "logo": "assets/icon.svg",
   "suggestedPrompts": [
     "Khi giáo viên cần soạn Kế hoạch bài dạy (KHBD) mới hoặc chuyển đổi giáo án cũ sang chuẩn Công văn 5512 / 2345 theo định hướng phát triển phẩm chất, năng lực",
